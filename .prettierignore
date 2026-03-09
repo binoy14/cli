@@ -10,6 +10,7 @@ pnpm-lock.yaml
 
 CHANGELOG.md
 .release-please-manifest.json
+.changeset
 **/tsconfig.json
 **/__snapshots__/**
 .claude
