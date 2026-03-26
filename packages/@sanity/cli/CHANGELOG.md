@@ -3,6 +3,27 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.2.2](https://github.com/sanity-io/cli/compare/cli-v6.2.1...cli-v6.2.2) (2026-03-26)
+
+
+### Bug Fixes
+
+* **dataset:alias:** passing apiName over displayName to input validation ([#773](https://github.com/sanity-io/cli/issues/773)) ([747be46](https://github.com/sanity-io/cli/commit/747be4683e854f170dba858704d929927ee47c68))
+* **deps:** update @sanity/telemetry to v0.9.0 ([#777](https://github.com/sanity-io/cli/issues/777)) ([fc44e3e](https://github.com/sanity-io/cli/commit/fc44e3e9fe6b6a750daa576b30e979c83622cdab))
+* **deps:** update sanity-tooling ([#766](https://github.com/sanity-io/cli/issues/766)) ([f337c42](https://github.com/sanity-io/cli/commit/f337c420b9d32877ed22c39eef8ba5d2940a7310))
+* **help:** resolve singular topic aliases with --help flag ([#792](https://github.com/sanity-io/cli/issues/792)) ([2ee676f](https://github.com/sanity-io/cli/commit/2ee676f3a1a1dc215887f09f8cb4c1ed5d47a5a1))
+* **import:** prompt for dataset when not provided ([#783](https://github.com/sanity-io/cli/issues/783)) ([ceac4b7](https://github.com/sanity-io/cli/commit/ceac4b7c267428aa4a9e6298db06031df1bcf5bd))
+* **login:** non-interactive login shows actionable error ([#767](https://github.com/sanity-io/cli/issues/767)) ([aa8b7c2](https://github.com/sanity-io/cli/commit/aa8b7c2ce3efe8576e3a270690581a08600da5f3))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @sanity/cli-core bumped to 1.2.2
+  * devDependencies
+    * @sanity/cli-test bumped to 0.2.8
+
 ## [6.2.1](https://github.com/sanity-io/cli/compare/cli-v6.2.0...cli-v6.2.1) (2026-03-24)
 
 
